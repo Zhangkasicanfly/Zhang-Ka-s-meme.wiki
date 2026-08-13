@@ -1,1 +1,5 @@
-Welcome to the Zhang-Ka-s-meme wiki!
+欢迎来到张卡斯的Wiki页面🎉🎉🎉
+
+_**想看内容请到右边的“总部”！**_
+
+（在PAGES的第二项！）
