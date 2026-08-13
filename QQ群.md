@@ -1,3 +1,4 @@
 大家可以加入张卡斯创建的猫窝：
-
-<img width="1284" height="2280" alt="qrcode_1786606637566" src="https://github.com/user-attachments/assets/df97d8f6-6fb0-4809-a213-f993c7cb5c52" />
+群号：619375745
+二维码：
+<img width="262" height="267" alt="屏幕截图 2026-08-13 153857" src="https://github.com/user-attachments/assets/73771632-78b2-49f5-a5dd-57f64d02f545" />
