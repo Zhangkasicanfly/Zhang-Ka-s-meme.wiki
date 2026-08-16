@@ -3,4 +3,5 @@
   <br />
   <i> - 我也是有底线的！有意见你看看张卡斯！- </i>
   <br /><br />
-此 Wiki 已运行 **{{DAYS}}** 天
+  此 Wiki 已运行 <strong>{{DAYS}}</strong> 天
+</div>
