@@ -3,5 +3,15 @@
   <br />
   <i> - 我也是有底线的！有意见你看看张卡斯！- </i>
   <br /><br />
-  此 Wiki 已运行 <strong>{{DAYS}}</strong> 天
+  此 Wiki 已运行 
+#+END_EXPORT
+
+#+BEGIN_SRC emacs-lisp :results raw
+  (let* ((start (date-to-time "2026-08-16"))
+         (now (current-time))
+         (diff (floor (/ (time-to-seconds (time-subtract now start)) 86400))))
+    (format "<strong>%d</strong> 天" (max diff 0)))
+#+END_SRC
+
+#+BEGIN_EXPORT html
 </div>
