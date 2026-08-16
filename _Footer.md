@@ -3,13 +3,5 @@
   <br />
   <i> - 我也是有底线的！有意见你看看张卡斯！- </i>
   <br /><br />
-  此 Wiki 已运行 <strong id="daysCount">--</strong> 天
+  此 Wiki 从 2026/8/2 开始运行
 </div>
-<script>
-  (function() {
-    var start = new Date(2026, 7, 2);  // 月份从0开始，8月 = 7
-    var now = new Date();
-    var diff = Math.floor((now - start) / (1000*60*60*24));
-    document.getElementById('daysCount').textContent = diff >= 0 ? diff : 0;
-  })();
-</script>
